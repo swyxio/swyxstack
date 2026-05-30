@@ -1,0 +1,3 @@
+# Local-only secrets for `wrangler dev` if this starter gains private bindings.
+# Do not commit real secret values.
+EXAMPLE_PRIVATE_TOKEN=replace-me
